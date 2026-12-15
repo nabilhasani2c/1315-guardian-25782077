@@ -1,0 +1,18 @@
+npm_xyz: "077"
+syslog_server: 192.168.77.1
+
+guardian:
+  poll_interval: 15
+  max_heal_attempts: 3
+
+router_policy:
+  loopback:
+    name: Loopback77
+    ip: 10.77.77.1
+    mask: 255.255.255.255
+    description: PROTECTED_BY_GUARDIAN_077
+
+switch_policy:
+  critical_vlan:
+    id: 577
+    name: GUARDIAN_077

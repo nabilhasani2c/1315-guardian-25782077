@@ -1,0 +1,14 @@
+---
+- name: Configure Syslog on all Cisco devices
+  hosts: all
+  gather_facts: no
+
+  tasks:
+    - name: Configure Syslog server
+      cisco.ios.ios_config:
+        lines:
+          - logging origin-id hostname
+          - logging host 192.168.77.1 transport udp port 514
+          - logging trap informational
+        save_when: modified
+
