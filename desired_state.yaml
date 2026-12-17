@@ -1,5 +1,5 @@
 npm_xyz: "077"
-syslog_server: 192.168.77.1
+syslog_server: 10.0.137.132
 
 guardian:
   poll_interval: 15
@@ -14,5 +14,5 @@ router_policy:
 
 switch_policy:
   critical_vlan:
-    id: 577
+    id: 277
     name: GUARDIAN_077
